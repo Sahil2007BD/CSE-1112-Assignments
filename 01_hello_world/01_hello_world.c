@@ -5,6 +5,4 @@ int main(){
     printf("Hello, %s", a);
     printf("\n");
     return 0;
-
-    /TEST
 }
