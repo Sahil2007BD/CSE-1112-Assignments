@@ -14,7 +14,7 @@ double power(double base, unsigned int exponent) {
     return base * half * half;
 }
 
-int main(void) {
+int main() {
     double base;
     int exponent;
 

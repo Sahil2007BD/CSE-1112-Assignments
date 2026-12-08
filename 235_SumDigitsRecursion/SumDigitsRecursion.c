@@ -7,7 +7,7 @@ unsigned int sum_digits(unsigned long long number) {
     return (unsigned int)(number % 10) + sum_digits(number / 10);
 }
 
-int main(void) {
+int main() {
     unsigned long long number;
 
     printf("Enter a non-negative integer: ");

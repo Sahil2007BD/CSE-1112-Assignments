@@ -7,7 +7,7 @@ unsigned long long gcd(unsigned long long first, unsigned long long second) {
     return gcd(second, first % second);
 }
 
-int main(void) {
+int main() {
     unsigned long long first, second;
 
     printf("Enter two non-negative integers: ");

@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main(void) {
+int main() {
     long long number;
     unsigned long long remaining;
     unsigned long long product = 1;

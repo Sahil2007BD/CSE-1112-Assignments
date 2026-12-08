@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int rows, i, j;
 
     printf("Enter number of rows (1-50): ");

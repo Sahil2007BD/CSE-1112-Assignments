@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main(void) {
+int main() {
     long long number, sum;
 
     printf("Enter a non-negative integer (0-1000000): ");

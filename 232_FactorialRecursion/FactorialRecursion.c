@@ -7,7 +7,7 @@ unsigned long long factorial(unsigned int number) {
     return number * factorial(number - 1);
 }
 
-int main(void) {
+int main() {
     int number;
 
     printf("Enter a non-negative integer (0-20): ");

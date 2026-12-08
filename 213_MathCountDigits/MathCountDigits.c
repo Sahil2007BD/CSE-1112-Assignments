@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main(void) {
+int main() {
     long long number;
     unsigned long long remaining;
     int digits = 0;

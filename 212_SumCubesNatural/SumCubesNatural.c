@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main(void) {
+int main() {
     unsigned long long number, triangular, sum;
 
     printf("Enter a non-negative integer (0-85000): ");

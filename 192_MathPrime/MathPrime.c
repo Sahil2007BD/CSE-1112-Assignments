@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main(void) {
+int main() {
     long long number;
     long long divisor;
     int is_prime = 1;

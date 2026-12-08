@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <string.h>
 
-int main(void) {
+int main() {
     char target[100], word[100];
     int found = 0;
     FILE *file;

@@ -9,7 +9,7 @@ unsigned int digit_factorial(unsigned int digit) {
     return factorial;
 }
 
-int main(void) {
+int main() {
     long long number, remaining;
     unsigned long long sum = 0;
 

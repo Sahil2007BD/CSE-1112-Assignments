@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int rows, columns, i, j;
     double first[10][10], second[10][10];
 

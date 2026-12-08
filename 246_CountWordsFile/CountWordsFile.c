@@ -1,7 +1,7 @@
 #include <ctype.h>
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int character, in_word = 0;
     unsigned long long words = 0;
     FILE *file = fopen("assignment242.txt", "r");

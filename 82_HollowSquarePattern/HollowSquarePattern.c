@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int size, row, column;
 
     printf("Enter square size (1-50): ");

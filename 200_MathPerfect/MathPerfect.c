@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main(void) {
+int main() {
     long long number, sum = 0, divisor;
 
     printf("Enter a positive integer (up to 1000000000): ");

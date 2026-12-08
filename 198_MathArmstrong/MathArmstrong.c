@@ -10,7 +10,7 @@ long long integer_power(int base, int exponent) {
     return result;
 }
 
-int main(void) {
+int main() {
     long long number, remaining, sum = 0;
     int digits = 0;
 

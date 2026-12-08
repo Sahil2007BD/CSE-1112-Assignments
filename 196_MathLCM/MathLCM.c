@@ -10,7 +10,7 @@ unsigned long long gcd(unsigned long long first, unsigned long long second) {
     return first;
 }
 
-int main(void) {
+int main() {
     long long first, second;
     unsigned long long a, b, common_divisor, lcm;
 

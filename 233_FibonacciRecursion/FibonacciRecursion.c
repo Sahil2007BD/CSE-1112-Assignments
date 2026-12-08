@@ -14,7 +14,7 @@ void print_fibonacci(int terms, unsigned long long first, unsigned long long sec
     }
 }
 
-int main(void) {
+int main() {
     int terms;
 
     printf("Enter number of terms (1-94): ");

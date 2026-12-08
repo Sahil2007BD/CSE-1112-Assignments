@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int character, source_close_result, destination_close_result;
     FILE *source = fopen("assignment242.txt", "r");
     FILE *destination;

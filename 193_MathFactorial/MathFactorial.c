@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int number, i;
     unsigned long long factorial = 1;
 

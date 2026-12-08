@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int rows, i, j;
 
     printf("Enter half-height of diamond (1-25): ");

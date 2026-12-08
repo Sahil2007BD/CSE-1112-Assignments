@@ -7,7 +7,7 @@ long long sum_natural_numbers(int number) {
     return number + sum_natural_numbers(number - 1);
 }
 
-int main(void) {
+int main() {
     int number;
 
     printf("Enter a non-negative integer (0-10000): ");

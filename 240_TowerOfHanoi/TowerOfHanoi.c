@@ -10,7 +10,7 @@ void tower_of_hanoi(int disks, char source, char auxiliary, char destination) {
     tower_of_hanoi(disks - 1, auxiliary, source, destination);
 }
 
-int main(void) {
+int main() {
     int disks;
 
     printf("Enter number of disks (1-15): ");

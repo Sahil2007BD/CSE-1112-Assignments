@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int terms, i;
     unsigned long long first = 0, second = 1, next;
 

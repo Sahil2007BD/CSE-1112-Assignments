@@ -14,7 +14,7 @@ double integer_power(double base, unsigned int exponent) {
     return result;
 }
 
-int main(void) {
+int main() {
     double base, result;
     int exponent;
     unsigned int magnitude;

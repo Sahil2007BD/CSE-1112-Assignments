@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int character, line_has_content = 0;
     unsigned long long lines = 0;
     FILE *file = fopen("assignment242.txt", "r");

@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int character;
     unsigned long long count = 0;
     FILE *file = fopen("assignment242.txt", "r");

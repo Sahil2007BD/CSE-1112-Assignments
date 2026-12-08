@@ -17,7 +17,7 @@ int binary_search(const int numbers[], int left, int right, int target) {
     return binary_search(numbers, middle + 1, right, target);
 }
 
-int main(void) {
+int main() {
     int numbers[100];
     int size, target, i, index;
 

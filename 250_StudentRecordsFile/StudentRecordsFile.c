@@ -6,7 +6,7 @@ struct Student {
     float marks;
 };
 
-int main(void) {
+int main() {
     struct Student student;
     int count, i;
     FILE *file;

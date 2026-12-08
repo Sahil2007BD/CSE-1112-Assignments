@@ -19,7 +19,7 @@ double square_root(double number) {
     return estimate;
 }
 
-int main(void) {
+int main() {
     double number;
 
     printf("Enter a non-negative number: ");

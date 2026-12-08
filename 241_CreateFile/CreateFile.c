@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main(void) {
+int main() {
     const char *filename = "assignment241.txt";
     FILE *file = fopen(filename, "w");
 

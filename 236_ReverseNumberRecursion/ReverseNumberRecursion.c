@@ -8,7 +8,7 @@ unsigned long long reverse_number(unsigned long long number,
     return reverse_number(number / 10, reversed * 10 + number % 10);
 }
 
-int main(void) {
+int main() {
     unsigned long long number;
 
     printf("Enter a non-negative integer: ");
