@@ -29,10 +29,7 @@ The goal isn't just to complete assignments — it's to build a strong foundatio
 
 This repository is limited to the assignment ranges requested:
 
-- Assignments **#1–99**
-- Matrix input/display, addition, subtraction, multiplication, and element-wise division (**#109–113**; division is an added exercise)
-- Assignments **#126–186**
-- Assignments **#191–200** and **#208–216**
+- Assignments **#Needed**
 - Assignments **#232–250**
 
 The previously missing **#75–83** and **#232–250** assignment folders and C programs have been added. For **#78**, the number pattern is `1`, `22`, `333`, and so on.
