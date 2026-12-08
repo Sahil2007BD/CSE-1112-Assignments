@@ -1,7 +1,24 @@
 #include <stdio.h>
-int main() {
-    long long n; int c = 0; printf("Enter number: "); scanf("%lld", &n);
-    if (n == 0) c = 1;
-    while (n != 0) { n /= 10; c++; }
-    printf("Digits = %d\n", c); return 0;
+
+int main(void) {
+    long long number;
+    unsigned long long remaining;
+    int digits = 0;
+
+    printf("Enter an integer: ");
+    if (scanf("%lld", &number) != 1) {
+        fprintf(stderr, "Invalid integer.\n");
+        return 1;
+    }
+
+    remaining = number < 0
+        ? 0ULL - (unsigned long long)number
+        : (unsigned long long)number;
+    do {
+        digits++;
+        remaining /= 10;
+    } while (remaining != 0);
+
+    printf("Number of digits = %d\n", digits);
+    return 0;
 }

@@ -1,7 +1,27 @@
 #include <stdio.h>
-int main() {
-    int n, orig, rev = 0; printf("Enter number: "); scanf("%d", &n);
-    orig = n;
-    while (n != 0) { rev = rev * 10 + n % 10; n /= 10; }
-    printf(orig == rev ? "Palindrome\n" : "Not Palindrome\n"); return 0;
+
+int main(void) {
+    long long number, original;
+    unsigned long long remaining, reversed = 0;
+
+    printf("Enter a non-negative integer: ");
+    if (scanf("%lld", &number) != 1 || number < 0) {
+        fprintf(stderr, "Enter a non-negative integer.\n");
+        return 1;
+    }
+
+    original = number;
+    remaining = (unsigned long long)number;
+    do {
+        reversed = reversed * 10 + remaining % 10;
+        remaining /= 10;
+    } while (remaining != 0);
+
+    if (reversed == (unsigned long long)original) {
+        printf("%lld is a palindrome number.\n", original);
+    } else {
+        printf("%lld is not a palindrome number.\n", original);
+    }
+
+    return 0;
 }

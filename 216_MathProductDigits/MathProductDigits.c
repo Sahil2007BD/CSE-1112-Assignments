@@ -1,7 +1,22 @@
 #include <stdio.h>
-int main() {
-    int n, p = 1; printf("Enter number: "); scanf("%d", &n);
-    if (n == 0) p = 0;
-    while (n != 0) { p *= n % 10; n /= 10; }
-    printf("Product = %d\n", p); return 0;
+
+int main(void) {
+    long long number;
+    unsigned long long remaining;
+    unsigned long long product = 1;
+
+    printf("Enter a non-negative integer: ");
+    if (scanf("%lld", &number) != 1 || number < 0) {
+        fprintf(stderr, "Enter a non-negative integer.\n");
+        return 1;
+    }
+
+    remaining = (unsigned long long)number;
+    do {
+        product *= remaining % 10;
+        remaining /= 10;
+    } while (remaining != 0);
+
+    printf("Product of digits = %llu\n", product);
+    return 0;
 }

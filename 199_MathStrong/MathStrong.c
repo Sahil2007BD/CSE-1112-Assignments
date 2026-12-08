@@ -1,11 +1,35 @@
 #include <stdio.h>
-int main() {
-    int n, t, sum = 0; printf("Enter number: "); scanf("%d", &n);
-    t = n;
-    while (t != 0) {
-        int r = t % 10, f = 1;
-        for (int i = 1; i <= r; i++) f *= i;
-        sum += f; t /= 10;
+
+unsigned int digit_factorial(unsigned int digit) {
+    unsigned int factorial = 1, i;
+
+    for (i = 2; i <= digit; i++) {
+        factorial *= i;
     }
-    printf(sum == n ? "Strong\n" : "Not Strong\n"); return 0;
+    return factorial;
+}
+
+int main(void) {
+    long long number, remaining;
+    unsigned long long sum = 0;
+
+    printf("Enter a non-negative integer: ");
+    if (scanf("%lld", &number) != 1 || number < 0) {
+        fprintf(stderr, "Enter a non-negative integer.\n");
+        return 1;
+    }
+
+    remaining = number;
+    do {
+        sum += digit_factorial((unsigned int)(remaining % 10));
+        remaining /= 10;
+    } while (remaining != 0);
+
+    if (sum == (unsigned long long)number) {
+        printf("%lld is a strong number.\n", number);
+    } else {
+        printf("%lld is not a strong number.\n", number);
+    }
+
+    return 0;
 }

@@ -1,14 +1,14 @@
 # 💻 CSE 1112 — C Programming
 
 <p align="center">
-  <b>250+ C Programming Assignments • 2nd Semester • CSE</b>
+  <b>Selected C Programming Assignments • 2nd Semester • CSE</b>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Language-C-A8B9CC?style=for-the-badge&logo=c&logoColor=white">
   <img src="https://img.shields.io/badge/Course-CSE%201112-blue?style=for-the-badge">
   <img src="https://img.shields.io/badge/Semester-2nd%20Semester-green?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Assignments-150%2B-orange?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Assignments-Selected-orange?style=for-the-badge">
 </p>
 
 ---
@@ -27,46 +27,13 @@ The goal isn't just to complete assignments — it's to build a strong foundatio
 
 ## 📚 What's Inside?
 
-The repository contains **150+ programming problems and assignments**, covering topics from basic C syntax to more advanced programming concepts.
+This repository is limited to the assignment ranges requested:
 
-### 🔰 Fundamentals
-- Variables & Data Types
-- Input & Output
-- Operators
-- Type Conversion
-- Basic Mathematical Problems
+- Assignments **#1–99**
+- Matrix input/display, addition, subtraction, multiplication, and element-wise division (**#109–113**; division is an added exercise)
+- Assignments **#126–186**
+- Assignments **#191–200** and **#208–216**
+- Assignments **#232–250**
 
-### 🔀 Decision Making
-- `if`
-- `if-else`
-- Nested Conditions
-- `switch`
-- Logical & Relational Operators
-
-### 🔁 Loops
-- `for`
-- `while`
-- `do-while`
-- Nested Loops
-- Pattern Problems
-
-### 🧩 Functions
-- User-defined Functions
-- Parameters & Arguments
-- Return Values
-- Recursive Functions
-
-### 📦 Arrays & Strings
-- One-dimensional Arrays
-- Two-dimensional Arrays
-- Searching
-- Sorting
-- String Manipulation
-
-### 🧠 Advanced Concepts
-- Pointers
-- Structures
-- Recursion
-- Memory Concepts
-- Problem Solving
+The previously missing **#75–83** and **#232–250** assignment folders and C programs have been added. For **#78**, the number pattern is `1`, `22`, `333`, and so on.
 

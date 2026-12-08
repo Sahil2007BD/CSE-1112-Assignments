@@ -1,5 +1,19 @@
 #include <stdio.h>
-int main() {
-    int n; printf("Enter number: "); scanf("%d", &n);
-    printf(n % 2 == 0 ? "Even\n" : "Odd\n"); return 0;
+
+int main(void) {
+    long long number;
+
+    printf("Enter an integer: ");
+    if (scanf("%lld", &number) != 1) {
+        fprintf(stderr, "Invalid integer.\n");
+        return 1;
+    }
+
+    if (number % 2 == 0) {
+        printf("%lld is even.\n", number);
+    } else {
+        printf("%lld is odd.\n", number);
+    }
+
+    return 0;
 }
